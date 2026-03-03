@@ -1,0 +1,55 @@
+/* Universal styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+}
+
+/* Material Design overrides */
+.mat-stepper-horizontal {
+  background: transparent !important;
+}
+
+.mat-step-header .mat-step-icon {
+  background-color: #667eea !important;
+}
+
+.mat-step-header .mat-step-icon-selected {
+  background-color: #764ba2 !important;
+}
+
+/* Custom utility classes */
+.full-width {
+  width: 100%;
+}
+
+.margin-top {
+  margin-top: 16px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.error-message {
+  color: #f44336;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.success-message {
+  color: #4caf50;
+  font-size: 14px;
+  margin: 16px 0;
+}
